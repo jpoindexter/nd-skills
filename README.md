@@ -139,3 +139,9 @@ The sanitized findings and limitations are documented in the [Claude + Codex con
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## A task to try
+
+Someone explicitly says they are stuck starting a task. Offer one reversible first action whose result they can see.
+
+Open [nd-task-initiation](skills/nd-task-initiation/SKILL.md).
